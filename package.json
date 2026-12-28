@@ -1,0 +1,112 @@
+{
+  "name": "dsh-whale-aquarium",
+  "version": "0.4.1",
+  "description": "Whale Girl Aquarium (鲸鱼娘鱼缸) — DeepSeek Harness (DSH) plugin that turns session health into a live glass aquarium below the composer. 16 Q-style Whale Girl data bubbles (context, tokens, TPS, cost, running subagents, errors), water level = context, fish = running subagents, seaweed = completed todos. Read-only, no extra model calls, no network requests.",
+  "keywords": [
+    "deepseek-harness",
+    "deepseek-harness-plugin",
+    "deepseek",
+    "dsh",
+    "dsh-plugin",
+    "dsh-plugin-recommendation",
+    "dsh-whale-aquarium",
+    "whale-girl",
+    "whale-girl-aquarium",
+    "whale-girl-plugin",
+    "鲸鱼娘",
+    "鲸鱼娘鱼缸",
+    "鲸鱼娘插件",
+    "大肥鱼",
+    "Q版鲸鱼娘",
+    "aquarium",
+    "fish-tank",
+    "fish-tank-plugin",
+    "鱼缸",
+    "鱼缸插件",
+    "DSH 插件",
+    "DSH 插件推荐",
+    "DeepSeek Harness 插件",
+    "session-health",
+    "session-monitor",
+    "context-pressure",
+    "context-monitor",
+    "token-usage",
+    "token-monitor",
+    "subagent",
+    "subagent-monitor",
+    "tokens",
+    "status-bar",
+    "status-bar-replacement",
+    "dashboard",
+    "desktop-widget",
+    "chibi",
+    "anime",
+    "tps",
+    "tps-monitor",
+    "cost-estimate",
+    "cost-tracker",
+    "todo",
+    "meme",
+    "上下文监控",
+    "Token 监控",
+    "费用估算",
+    "子代理监控",
+    "会话健康度"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.webp",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "projection.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.webp",
+    "assets",
+    "docs",
+    "THIRD_PARTY_NOTICES.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-alpha.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-chat"
+      ]
+    }
+  },
+  "license": "MIT",
+  "author": "Wang Siyu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aazjzkskkw/dsh-whale-aquarium.git"
+  },
+  "homepage": "https://github.com/aazjzkskkw/dsh-whale-aquarium#readme",
+  "bugs": {
+    "url": "https://github.com/aazjzkskkw/dsh-whale-aquarium/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node test/aquarium.test.mjs",
+    "embed:assets": "node scripts/embed-whale-assets.mjs",
+    "check": "node --check index.js && node --check projection.js && node --check client.js && npm test",
+    "prepublishOnly": "npm run check"
+  }
+}

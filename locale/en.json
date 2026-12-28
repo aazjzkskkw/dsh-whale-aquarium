@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Whale Girl Aquarium · DSH session tank",
+    "description": "DeepSeek Harness (DSH) plugin that adds a complete glass aquarium below the composer: the Whale Girl, 16 data bubbles with dedicated Q-style Whale Girl icons (status, model, title, workspace, turns/steps, durations, TTFT/decode speed, cache hit, tokens, context, TPS, AI run time, cost estimate, subagents, queue, and errors), subagent fish, seaweed, and rising bubbles all live inside the tank. The model is detected and cost estimated by the plugin's own projections, independent of other status-bar plugins; each fish is a different chibi DeepSeek-girl pose (coffee, magnifying glass, laptop, umbrella, fishing rod, celebration) with a nameplate showing the subagent it represents; only running real subagents spawn fish, while background jobs neither spawn fish nor count as subagents. The built-in stats row below the composer is covered by default, and a header toggle reveals or hides it and remembers the choice. Water level = context pressure, murk = recent tool failure rate, bubbles = output speed, fish = running subagents, seaweed = completed todos. The Whale Girl changes her pose with the tank's health (happy/cautious/sweating/panicking) and reminds you to “change the water” (compact context or start a new session) when it gets full. Read-only: no extra model calls, no network requests, no interruptions; run /tank for a text report. Sprites and parts of the dashboard logic are MIT-credited.",
+    "detail": "docs/DETAIL.md"
+  }
+}
