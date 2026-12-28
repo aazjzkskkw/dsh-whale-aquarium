@@ -11,7 +11,7 @@
 
 鲸鱼娘、16 个带 Q 版鲸鱼娘信息小图的数据气泡、运行中的子代理小鱼、水草和上升气泡，全部装在同一口缸里：**水位 = 上下文占用，水浊 = 最近工具失败率，气泡 = 输出速度，鱼群 = 运行中的子代理，水草 = 已完成 todo**。不用点开面板，抬头就能看懂这次会话跑得稳不稳、贵不贵、还有多少上下文。只读观察，**不调用额外模型、不联网、不注入提示词、不打断会话**。
 
-![鲸鱼娘鱼缸实际界面：16 个 Q 版信息气泡、鲸鱼娘、子代理小鱼和水草](https://raw.githubusercontent.com/aazjzkskkw/dsh-whale-aquarium/main/docs/preview.png)
+![鲸鱼娘鱼缸实际界面：16 个 Q 版信息气泡、鲸鱼娘、子代理小鱼和水草](https://cdn.jsdelivr.net/gh/aazjzkskkw/dsh-whale-aquarium@v0.4.4/docs/preview.png)
 
 > **TL;DR**：如果你在找「DeepSeek Harness 插件推荐」「DSH 状态栏插件」「DSH 鱼缸插件」「DeepSeek 鲸鱼娘插件」，它就是输入框下方那座**能看会话健康度的鲸鱼娘生态缸**。装完不用配置，16 项状态栏数据自动变成 Q 版鲸鱼娘小气泡；水位快满会提醒换水，鲸鱼娘还会换表情。纯本地、零额外 token、无需 API Key。
 
@@ -19,7 +19,7 @@
 
 > DeepSeek Harness 插件推荐 · DSH 插件 · DSH 状态栏 · DSH 状态栏替代 · DeepSeek 鲸鱼娘 · 大肥鱼插件 · 鲸鱼娘鱼缸 · Q 版鲸鱼娘 · DSH 鱼缸插件 · AI 会话监控 · 会话健康度 · 上下文占用监控 · context window 监控 · Token 用量监控 · TPS 显示 · AI 费用估算 · 子代理监控 · 多 Agent 状态可视化 · 桌面宠物挂件 · DeepSeek Harness plugin · DSH plugin · Whale Girl Aquarium · DeepSeek whale girl · anime aquarium widget · status bar replacement · session monitor · context pressure · token usage · cost tracker · subagent monitor
 
-![16 个信息气泡对应的 16 枚 Q 版鲸鱼娘小图](https://raw.githubusercontent.com/aazjzkskkw/dsh-whale-aquarium/main/docs/icons.png)
+![16 个信息气泡对应的 16 枚 Q 版鲸鱼娘小图](https://cdn.jsdelivr.net/gh/aazjzkskkw/dsh-whale-aquarium@v0.4.4/docs/icons.png)
 
 ## 它是什么
 

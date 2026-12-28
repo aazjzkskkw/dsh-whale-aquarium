@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.4 — 2026-12-28
+
+- README 展示图从 `raw.githubusercontent.com` 切换到 jsDelivr CDN，避免国内网络加载超时。
+- 修复 npm/GitHub 页面中鲸鱼娘鱼缸主视觉与 16 枚信息小图无法显示的问题。
+
 ## 0.4.3 — 2026-12-28
 
 - README 顶部增加“快速安装”说明。
