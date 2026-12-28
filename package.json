@@ -1,6 +1,6 @@
 {
   "name": "dsh-whale-aquarium",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Whale Girl Aquarium (鲸鱼娘鱼缸) — DeepSeek Harness (DSH) plugin: 16 Q-style Whale Girl data bubbles in a live glass tank below the composer. Water = context, fish = running subagents, seaweed = todos. Read-only, offline, no extra model calls.",
   "keywords": [
     "deepseek-harness",

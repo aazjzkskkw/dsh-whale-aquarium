@@ -7,6 +7,8 @@
 
 **DeepSeek Harness（DSH）的「会话生态缸」插件：把当前会话的健康度，变成输入框下方一座实时玻璃鱼缸。**
 
+**快速安装**：在 DSH 的 **Plugins → Add plugin** 输入 `dsh-whale-aquarium`，或运行 `dsh plugin --profile web add dsh-whale-aquarium`。
+
 鲸鱼娘、16 个带 Q 版鲸鱼娘信息小图的数据气泡、运行中的子代理小鱼、水草和上升气泡，全部装在同一口缸里：**水位 = 上下文占用，水浊 = 最近工具失败率，气泡 = 输出速度，鱼群 = 运行中的子代理，水草 = 已完成 todo**。不用点开面板，抬头就能看懂这次会话跑得稳不稳、贵不贵、还有多少上下文。只读观察，**不调用额外模型、不联网、不注入提示词、不打断会话**。
 
 ![鲸鱼娘鱼缸实际界面：16 个 Q 版信息气泡、鲸鱼娘、子代理小鱼和水草](https://raw.githubusercontent.com/aazjzkskkw/dsh-whale-aquarium/main/docs/preview.png)
